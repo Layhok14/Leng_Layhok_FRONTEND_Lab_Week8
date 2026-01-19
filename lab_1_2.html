@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="box" style="width: 100px; height: 100px; background-color: blue;"></div>
+    <button id="color-btn">Turn Red</button>
+
+</body>
+<script>
+    const box = document.getElementById("box")
+    const btn = document.getElementById("color-btn")
+    const changeColor = function(){
+        box.style.backgroundColor = 'red'
+    }
+    btn.addEventListener("click",changeColor)
+</script>
+</html>

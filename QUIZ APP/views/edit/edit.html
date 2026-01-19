@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Edit Quiz</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script defer src="edit.js"></script>
+</head>
+<body class="edit-page">
+  <div id="nav">
+      <div id="nav-left">
+        <img src="../../img/logo.png">
+        <p>Quiz App</p>
+      </div>
+      <div id="nav-right">
+        <a id="choices 1" href="edit.html">Edit quiz</a>
+        <a id="choices 2" href="../play/play.html">Play quiz</a>
+      </div>
+  </div>
+  <div id="edit-container">
+    <button id="addBtn" class="btn-add-question">Add question</button>
+    <div id="questionsList"></div>
+  </div>
+  <div id="dialog" class="dialog" style="display: none;">
+    <div class="dialog-content">
+      <h2>Create new question</h2>
+      <div class="dialog-form">
+        <label>Title</label>
+        <input id="dialogTitle" type="text" placeholder="Question title"/>
+        <label>Answers</label>
+        <div class="answers-group">
+          <div class="answer-input">
+            <input id="answerA" type="text" placeholder="Answer A"/>
+          </div>
+          <div class="answer-input">
+            <input id="answerB" type="text" placeholder="Answer B"/>
+          </div>
+          <div class="answer-input">
+            <input id="answerC" type="text" placeholder="Answer C"/>
+          </div>
+          <div class="answer-input">
+            <input id="answerD" type="text" placeholder="Answer D"/>
+          </div>
+        </div>
+      </div>
+      <div class="dialog-btn">
+        <button id="cancelBtn">Cancel</button>
+        <button id="saveBtn">Save</button>
+      </div>
+      </div>
+     </div>
+</body>
+</html>

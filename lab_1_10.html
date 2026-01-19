@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="search-input" placeholder="Search item...">
+    <ul id="items-list"></ul>
+
+</body>
+<script>
+    const input = document.getElementById("search-input")
+    const lst = document.getElementById("items-list")
+    let items = ["Book", "Pen","Pencil","Paper","Backpack"]
+    const render = function(filterText){
+        lst.innerHTML = ""
+        for(let element of items){
+            if(element.toLowerCase().includes(filterText.toLowerCase())){
+                const newItemList = document.createElement("li")
+                newItemList.textContent = element
+                console.log(newItemList.textContent)
+                lst.appendChild(newItemList)  
+            }
+        }
+    }
+    input.addEventListener("input",()=>render(input.value))
+</script>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="new-fruit">
+    <button id="add-btn">Add Fruit</button>
+    <ul id="fruit-list"></ul>
+</body>
+<script>
+    const list = document.getElementById("fruit-list")
+    const input = document.getElementById("new-fruit")  
+    const btn = document.getElementById("add-btn")
+    let fruits = [];    
+    let i =0;
+    const renderFruits = function(){
+        list.innerHTML =""
+        for (let element of fruits){
+            const newElement = document.createElement("li")
+            newElement.textContent = element
+            list.appendChild(newElement)
+        }
+    }
+    btn.addEventListener("click",function(){
+        const name = input.value
+        if(name!=""){
+            fruits.push(name)
+            input.value = ""
+            renderFruits()
+        }
+    })
+</script>
+</html>

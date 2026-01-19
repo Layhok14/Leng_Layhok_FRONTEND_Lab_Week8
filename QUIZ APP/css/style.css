@@ -1,0 +1,257 @@
+body {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: rgb(253, 253, 253);
+  font-size: 30px;
+  font-family: calibri;
+  box-sizing: border-box;
+  gap: 1.5rem;
+}
+.quiz-start{
+  background-color: rgb(158, 93, 219);
+}
+.edit-page{
+  background-color: rgb(176, 174, 174);
+}
+.active{
+  padding: 5px;
+  background-color: rgb(134, 26, 134);
+}
+#nav{
+  background-color: rgb(165, 159, 159);
+  border-radius: 10px;
+  padding: 0.5rem 5rem;
+  display: flex;
+  width: 90vw;
+  max-width: 1420px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#nav-left{
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+#nav-left img{
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+}
+#nav-right{
+  display:flex;
+  gap: 2rem;
+  align-items: center;
+}
+#nav-right a{
+  color: black;
+  justify-content: center;
+}
+#choices {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 10px;
+  margin: 20px 0;
+  justify-content: center;
+  align-items: center;
+}
+
+#start {
+  background-color: rgb(247, 242, 242);
+  border-radius: 20px;
+  padding: 20px;
+  font-size: 300%;
+  cursor: pointer;
+}
+
+#quiz {
+  width: 800px;
+  max-width: 80%;
+  background-color: rgb(249, 249, 249);
+  border-radius: 20px;
+  padding: 10px;
+}
+#question {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#choices {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 10px;
+  margin: 20px 0;
+  justify-content: center;
+  align-items: center;
+}
+.choice {
+  display: inline-block;
+  width: 135px;
+  text-align: center;
+  border: 1px solid grey;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 5px;
+}
+.choice:hover {
+  border: 1px solid rgb(15, 15, 15);
+}
+
+#scoreContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#add-question{
+  padding: 5px;
+  background-color: rgb(134, 26, 134);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  max-width: 100px;
+  text-align: center;
+}
+#choices-q-section{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+  justify-content: flex-start;
+  width:90vw;
+}
+.question-choice{
+  width: 80vw;
+  padding: 5px;
+  background-color: white;
+  color: black;
+  border-radius: 1rem;
+}
+svg{
+  height: 20px;
+  width: 20px;
+}
+#edit-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 90vw;
+  max-width: 800px;
+  margin-top: 20px;
+}
+.btn-add-question {
+  background-color: rgb(134, 26, 134);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  width: max-content;
+}
+.btn-add-question:hover {
+  background-color: rgb(104, 16, 104);
+}
+#questionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.question-item {
+  background-color: white;
+  padding: 15px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.question-title {
+  flex: 1;
+  font-size: 18px;
+  color: #333;
+}
+.question-buttons {
+  display: flex;
+  gap: 10px;
+}
+.btn-edit, .btn-delete {
+  background-color: white;
+  border: 2px solid #333;
+  padding: 8px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+.dialog {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.dialog-content {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.dialog-content h2 {
+  margin: 0 0 20px 0;
+  color: rgb(134, 26, 134);
+  text-align: center;
+}
+.dialog-form {
+  margin-bottom: 20px;
+}
+.dialog-form label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+.dialog-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+.answers-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.answer-input {
+  display: flex;
+  align-items: center;
+}
+.answer-input input {
+  cursor: pointer;
+}
+.dialog-btn {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
